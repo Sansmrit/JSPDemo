@@ -1,0 +1,11 @@
+INDEX VERSION 1.134
+D:\FYMCA53\JSPCookies\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1673980461.index
+\JSPCookies\src\main\java
+D:\FYMCA53\JSPCookies\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3787764561.index
+\JSPCookies1\src\main\java
+D:\FYMCA53\JSPCookies\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2921290909.index
+\JSPDemo\src\main\java
+D:\FYMCA53\JSPCookies\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2560904741.index
+\JSPCookies45\src\main\java
+D:\FYMCA53\JSPCookies\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2099168083.index
+\JSPCookies\src\main\java
